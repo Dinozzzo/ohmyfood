@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import styles from "./RestaurantCard.module.css";
 
-export default function RestaurantCard() {
+export default function RestaurantCard({ restaurant }) {
   return (
     <Link className={styles.card} href="/restaurant/la-palette-du-gout">
       <div className={styles.imageWrapper}>
