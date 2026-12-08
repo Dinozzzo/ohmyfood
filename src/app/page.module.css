@@ -49,14 +49,16 @@
 }
 
 .cta {
-  background: linear-gradient(to bottom right, #FF79DA, #9356DC);
+  background: linear-gradient(to bottom right, #ff79da, #9356dc);
   color: white;
   border: none;
   padding: 1rem 2rem;
   border-radius: 25px;
   font-weight: 500;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
 .cta:hover {
@@ -87,7 +89,7 @@
   display: grid;
   gap: 2rem;
   grid-template-columns: repeat(2, minmax(0, 490px));
-  justify-content: center;
+  justify-content: space-between;
 }
 
 .footer {
@@ -117,7 +119,7 @@
 }
 
 .footer a:hover {
-  color: #9356DC;
+  color: #9356dc;
 }
 
 @media (max-width: 1024px) {

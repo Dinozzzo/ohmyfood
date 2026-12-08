@@ -1,0 +1,73 @@
+/* 1. La carte entière (le Link) */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 2. La zone image : référence pour le badge */
+.imageWrapper {
+  position: relative;
+  height: 175px;
+}
+
+/* 3. La photo : remplit sa zone sans être déformée */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 4. Le badge « Nouveau », posé sur la photo */
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  padding: 4px 12px;
+  background: #99e2d0;
+  color: #008766;
+  font-size: 0.875rem;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* 5. La zone infos : texte à gauche, cœur à droite */
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+/* 6. Le nom du restaurant */
+.name {
+  font-size: 1.1rem;
+  font-weight: 7c00;
+  color: #000000;
+}
+
+/* 7. Le quartier */
+.location {
+  font-weight: 300;
+  color: #353535;
+}
+
+/* 8. Le cœur */
+.heart {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  color: #353535;
+}
