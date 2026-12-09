@@ -1,5 +1,6 @@
-/* 1. La carte entière (le Link) */
+/* 1. La carte entière (l'article) */
 .card {
+  position: relative; /* cadre de référence pour le calque du lien */
   display: flex;
   flex-direction: column;
   background: #ffffff;
@@ -54,17 +55,50 @@
 /* 6. Le nom du restaurant */
 .name {
   font-size: 1.1rem;
-  font-weight: 7c00;
+  font-weight: 700;
   color: #000000;
 }
 
-/* 7. Le quartier */
+/* 6 bis. Le lien étiré (stretched link) */
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.link:focus-visible {
+  outline: none;
+}
+
+.card:has(.link:focus-visible) {
+  outline: 3px solid #9356dc;
+  outline-offset: 3px;
+}
+
+/* 7. La zone géographique */
 .location {
   font-weight: 300;
   color: #353535;
 }
 
-/* 8. Le cœur */
+/* 8. Le bouton like : au-dessus du calque */
+.likeButton {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-shrink: 0;
+  padding: 4px;
+  background: none;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.likeButton:focus-visible {
+  outline: 2px solid #9356dc;
+}
+
+/* 9. Le cœur (le dessin) */
 .heart {
   flex-shrink: 0;
   width: 24px;
